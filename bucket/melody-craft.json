@@ -1,0 +1,37 @@
+{
+    "version": "0.1.1",
+    "description": "Offline audio-to-MIDI vocal and instrument transcription workbench with pitch-bend preservation and A/B auditioning.",
+    "homepage": "https://hannes-software.com/melody-craft/",
+    "license": {
+        "identifier": "Freeware",
+        "url": "https://hannes-software.com/terms/"
+    },
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/hannes-wan/melody-craft-official/releases/download/v0.1.1/melody-craft-0.1.1-windows-x64-setup.exe#/dl.7z",
+            "hash": "5d35a50f19e781eb0194fac022e872694d8022e23c84ab55aa3f0935e6842078"
+        }
+    },
+    "pre_install": "Remove-Item \"$dir\\`$PLUGINSDIR\", \"$dir\\Uninstall.exe\" -Force -Recurse -ErrorAction SilentlyContinue",
+    "bin": "melody-craft.exe",
+    "shortcuts": [
+        [
+            "melody-craft.exe",
+            "Melody Craft"
+        ]
+    ],
+    "checkver": {
+        "github": "https://github.com/hannes-wan/melody-craft-official"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/hannes-wan/melody-craft-official/releases/download/v$version/melody-craft-$version-windows-x64-setup.exe#/dl.7z"
+            }
+        },
+        "hash": {
+            "url": "https://github.com/hannes-wan/melody-craft-official/releases/download/v$version/SHA256SUMS",
+            "regex": "([a-fA-F0-9]{64})\\s+\\*?melody-craft-\\$version-windows-x64-setup\\.exe"
+        }
+    }
+}

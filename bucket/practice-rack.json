@@ -1,0 +1,37 @@
+{
+    "version": "0.1.10",
+    "description": "Standalone offline guitar amp simulator and practice rack with cabinet IR convolution, FFT tuner, and looper.",
+    "homepage": "https://hannes-software.com/practice-rack/",
+    "license": {
+        "identifier": "Freeware",
+        "url": "https://hannes-software.com/terms/"
+    },
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/hannes-wan/practice-rack-official/releases/download/v0.1.10/practice-rack-0.1.10-windows-x64-setup.exe#/dl.7z",
+            "hash": "c381f78c2468eea3a2162a8e1cd93dcd507e77d93fc7393b12262152ca540a72"
+        }
+    },
+    "pre_install": "Remove-Item \"$dir\\`$PLUGINSDIR\", \"$dir\\Uninstall.exe\" -Force -Recurse -ErrorAction SilentlyContinue",
+    "bin": "practice-rack.exe",
+    "shortcuts": [
+        [
+            "practice-rack.exe",
+            "Practice Rack"
+        ]
+    ],
+    "checkver": {
+        "github": "https://github.com/hannes-wan/practice-rack-official"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/hannes-wan/practice-rack-official/releases/download/v$version/practice-rack-$version-windows-x64-setup.exe#/dl.7z"
+            }
+        },
+        "hash": {
+            "url": "https://github.com/hannes-wan/practice-rack-official/releases/download/v$version/SHA256SUMS",
+            "regex": "([a-fA-F0-9]{64})\\s+\\*?practice-rack-\\$version-windows-x64-setup\\.exe"
+        }
+    }
+}

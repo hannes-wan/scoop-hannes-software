@@ -1,0 +1,37 @@
+{
+    "version": "0.1.2",
+    "description": "Offline backing-track and chord-chart rehearsal studio with 648 practice charts and MIDI/WAV/PDF export (free Community Edition).",
+    "homepage": "https://hannes-software.com/jamloom/",
+    "license": {
+        "identifier": "Freeware",
+        "url": "https://hannes-software.com/terms/"
+    },
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/hannes-wan/jamloom-official/releases/download/v0.1.2/jamloom-0.1.2-windows-x64-setup.exe#/dl.7z",
+            "hash": "b946b5b321b3b771760637aae24b1cf3c309522c343d9acac80d9e9b0369289d"
+        }
+    },
+    "pre_install": "Remove-Item \"$dir\\`$PLUGINSDIR\", \"$dir\\Uninstall.exe\" -Force -Recurse -ErrorAction SilentlyContinue",
+    "bin": "jamloom.exe",
+    "shortcuts": [
+        [
+            "jamloom.exe",
+            "JamLoom"
+        ]
+    ],
+    "checkver": {
+        "github": "https://github.com/hannes-wan/jamloom-official"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/hannes-wan/jamloom-official/releases/download/v$version/jamloom-$version-windows-x64-setup.exe#/dl.7z"
+            }
+        },
+        "hash": {
+            "url": "https://github.com/hannes-wan/jamloom-official/releases/download/v$version/SHA256SUMS",
+            "regex": "([a-fA-F0-9]{64})\\s+\\*?jamloom-\\$version-windows-x64-setup\\.exe"
+        }
+    }
+}

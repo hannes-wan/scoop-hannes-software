@@ -1,0 +1,37 @@
+{
+    "version": "0.2.0",
+    "description": "Offline guitar chord chart maker and ergonomic fretboard voicing generator ranked by span and position.",
+    "homepage": "https://hannes-software.com/fretboard-lab/",
+    "license": {
+        "identifier": "Freeware",
+        "url": "https://hannes-software.com/terms/"
+    },
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/hannes-wan/fretboard-lab-official/releases/download/v0.2.0/fretboard-lab-0.2.0-windows-x64-setup.exe#/dl.7z",
+            "hash": "6631f6600d5a079b82d0caeed27abb052eca140e2a3b48b6115a574cee4396cd"
+        }
+    },
+    "pre_install": "Remove-Item \"$dir\\`$PLUGINSDIR\", \"$dir\\Uninstall.exe\" -Force -Recurse -ErrorAction SilentlyContinue",
+    "bin": "fretboard-lab.exe",
+    "shortcuts": [
+        [
+            "fretboard-lab.exe",
+            "Fretboard Lab"
+        ]
+    ],
+    "checkver": {
+        "github": "https://github.com/hannes-wan/fretboard-lab-official"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/hannes-wan/fretboard-lab-official/releases/download/v$version/fretboard-lab-$version-windows-x64-setup.exe#/dl.7z"
+            }
+        },
+        "hash": {
+            "url": "https://github.com/hannes-wan/fretboard-lab-official/releases/download/v$version/SHA256SUMS",
+            "regex": "([a-fA-F0-9]{64})\\s+\\*?fretboard-lab-\\$version-windows-x64-setup\\.exe"
+        }
+    }
+}
