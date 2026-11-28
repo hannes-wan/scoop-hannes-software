@@ -1,5 +1,5 @@
 {
-    "version": "1.0.5",
+    "version": "1.0.6",
     "description": "Offline RTSP/SDP/RTP/RTCP stream diagnostics and camera troubleshooting workbench.",
     "homepage": "https://hannes-software.com/rtsp-inspector/",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/hannes-wan/rtsp-inspector-official/releases/download/v1.0.5/rtsp-inspector-1.0.5-windows-x64-setup.exe#/dl.7z",
-            "hash": "cd9ba346d3ee9729126763a60ff6506ce201fd54079b4a26b7b3ee4cfaf0ed5e"
+            "url": "https://github.com/hannes-wan/rtsp-inspector-official/releases/download/v1.0.6/rtsp-inspector-1.0.6-windows-x64-setup.exe#/dl.7z",
+            "hash": "e8bcdb9fceb5034e169b4df9ab6718f2963e6bf127200968497c60679b75c68b"
         }
     },
     "pre_install": "Remove-Item \"$dir\\`$PLUGINSDIR\", \"$dir\\Uninstall.exe\" -Force -Recurse -ErrorAction SilentlyContinue",
