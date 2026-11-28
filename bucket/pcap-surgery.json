@@ -1,5 +1,5 @@
 {
-    "version": "0.1.10",
+    "version": "0.1.11",
     "description": "Offline PCAP analyzer and safe packet header editor with checksum repair preview.",
     "homepage": "https://hannes-software.com/pcap-surgery/",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/hannes-wan/pcap-surgery-official/releases/download/v0.1.10/pcap-surgery-0.1.10-windows-x64-setup.exe#/dl.7z",
-            "hash": "c2103084f2e5d730412ae1da1e9d4f7b430e9ccdbafdc10063d5e67a46c0b968"
+            "url": "https://github.com/hannes-wan/pcap-surgery-official/releases/download/v0.1.11/pcap-surgery-0.1.11-windows-x64-setup.exe#/dl.7z",
+            "hash": "55a7ec8c9d5c94f10f531316292c1ebd8e5be39bb675327eea186006d0adc7a1"
         }
     },
     "pre_install": "Remove-Item \"$dir\\`$PLUGINSDIR\", \"$dir\\Uninstall.exe\" -Force -Recurse -ErrorAction SilentlyContinue",
