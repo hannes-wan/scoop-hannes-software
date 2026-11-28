@@ -1,5 +1,5 @@
 {
-    "version": "0.1.1",
+    "version": "0.1.2",
     "description": "Dedicated electric bass amp simulator, 12-module effects rack, 5-string tuner, and Windows VST3 plugin (free Community Edition).",
     "homepage": "https://hannes-software.com/thump-forge/",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/hannes-wan/thump-forge-official/releases/download/v0.1.1/thump-forge-0.1.1-windows-x64-setup.exe#/dl.7z",
-            "hash": "030029cf984ecef4ae0435a42b6936ab91de607540bd37cc0928ee312cf9cb2a"
+            "url": "https://github.com/hannes-wan/thump-forge-official/releases/download/v0.1.2/thump-forge-0.1.2-windows-x64-setup.exe#/dl.7z",
+            "hash": "f524930e678334db06472f67297c8c322a18cb71fd3ed00eff68123633beef10"
         }
     },
     "pre_install": "Remove-Item \"$dir\\`$PLUGINSDIR\", \"$dir\\Uninstall.exe\" -Force -Recurse -ErrorAction SilentlyContinue",
