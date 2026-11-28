@@ -1,5 +1,5 @@
 {
-    "version": "0.1.2",
+    "version": "0.1.3",
     "description": "Offline virtual modular synthesizer with explicit oscillator, filter, envelope, and stereo effects graph (free Community Edition).",
     "homepage": "https://hannes-software.com/tone-forge/",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/hannes-wan/tone-forge-official/releases/download/v0.1.2/tone-forge-0.1.2-windows-x64-setup.exe#/dl.7z",
-            "hash": "7a6f07b768a0fab5c253daba1e6ba9f4dfd79905ddbfa7a680019603e5b6740d"
+            "url": "https://github.com/hannes-wan/tone-forge-official/releases/download/v0.1.3/tone-forge-0.1.3-windows-x64-setup.exe#/dl.7z",
+            "hash": "533828e386fe77f26e68dc20972919f616c09c370035772488ad631d42642533"
         }
     },
     "pre_install": "Remove-Item \"$dir\\`$PLUGINSDIR\", \"$dir\\Uninstall.exe\" -Force -Recurse -ErrorAction SilentlyContinue",
