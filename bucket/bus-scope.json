@@ -1,5 +1,5 @@
 {
-    "version": "0.1.10",
+    "version": "0.1.11",
     "description": "Offline USB protocol analyzer connecting Windows USBPcap capture to filtered transfer timelines and descriptors.",
     "homepage": "https://hannes-software.com/bus-scope/",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/hannes-wan/bus-scope-official/releases/download/v0.1.10/bus-scope-0.1.10-windows-x64-setup.exe#/dl.7z",
-            "hash": "f419549a8a542b54d4b87beafe7053d343b1f07a3a11f6103f2053210ed9baba"
+            "url": "https://github.com/hannes-wan/bus-scope-official/releases/download/v0.1.11/bus-scope-0.1.11-windows-x64-setup.exe#/dl.7z",
+            "hash": "26674239cbdc66e9b84308ae06ad61082b69a71807086bccd05b164eef196f48"
         }
     },
     "pre_install": "Remove-Item \"$dir\\`$PLUGINSDIR\", \"$dir\\Uninstall.exe\" -Force -Recurse -ErrorAction SilentlyContinue",
