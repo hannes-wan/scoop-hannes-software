@@ -1,5 +1,5 @@
 {
-    "version": "0.1.7",
+    "version": "0.1.8",
     "description": "Local-first SQLite dental clinic management software with native FDI charting and restorable backups.",
     "homepage": "https://hannes-software.com/dental-ark/",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/hannes-wan/dental-ark-official/releases/download/v0.1.7/dental-ark-0.1.7-windows-x64-setup.exe#/dl.7z",
-            "hash": "92bd092972e4b19b105f34c4cebbd94c9dc077eefbe4534fc57bdb07e2c006ab"
+            "url": "https://github.com/hannes-wan/dental-ark-official/releases/download/v0.1.8/dental-ark-0.1.8-windows-x64-setup.exe#/dl.7z",
+            "hash": "2a91f1b3c6d74c8646c6eb922f44880a7f03851bc644c9ab14cf2b6d56dc3429"
         }
     },
     "pre_install": "Remove-Item \"$dir\\`$PLUGINSDIR\", \"$dir\\Uninstall.exe\" -Force -Recurse -ErrorAction SilentlyContinue",
