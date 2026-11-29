@@ -1,5 +1,5 @@
 {
-    "version": "0.1.7",
+    "version": "0.1.8",
     "description": "Free 88-key virtual piano for computer keyboard and MIDI controllers with streamed grand-piano samples.",
     "homepage": "https://hannes-software.com/type-piano/",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/hannes-wan/type-piano-official/releases/download/v0.1.7/type-piano-0.1.7-windows-x64-setup.exe#/dl.7z",
-            "hash": "372cbf061fe3cda21d7a13e962b8965ff1a0f432d1acab3e2e267c2c207f3bc8"
+            "url": "https://github.com/hannes-wan/type-piano-official/releases/download/v0.1.8/type-piano-0.1.8-windows-x64-setup.exe#/dl.7z",
+            "hash": "8200d5fce8283102af5dc6f0149198580e783d2b99ea447cd42a1e46723c39a5"
         }
     },
     "pre_install": "Remove-Item \"$dir\\`$PLUGINSDIR\", \"$dir\\Uninstall.exe\" -Force -Recurse -ErrorAction SilentlyContinue",
