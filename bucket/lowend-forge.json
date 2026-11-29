@@ -1,5 +1,5 @@
 {
-    "version": "0.1.12",
+    "version": "0.1.13",
     "description": "Offline bass tab generator combining onset detection and monophonic pitch tracking with editable four-string tablature.",
     "homepage": "https://hannes-software.com/lowend-forge/",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/hannes-wan/lowend-forge-official/releases/download/v0.1.12/lowend-forge-0.1.12-windows-x64-setup.exe#/dl.7z",
-            "hash": "824db666869ac827d70c66ece788a5441882cd341435b375080a7ba9fa429c12"
+            "url": "https://github.com/hannes-wan/lowend-forge-official/releases/download/v0.1.13/lowend-forge-0.1.13-windows-x64-setup.exe#/dl.7z",
+            "hash": "016c03c7c18d8b4672b143bacb4fdf24f05bfa8d6548658028afca61b1a742c9"
         }
     },
     "pre_install": "Remove-Item \"$dir\\`$PLUGINSDIR\", \"$dir\\Uninstall.exe\" -Force -Recurse -ErrorAction SilentlyContinue",
