@@ -1,5 +1,5 @@
 {
-    "version": "0.1.2",
+    "version": "0.1.4",
     "description": "Offline desktop screenplay editor and multi-character Kokoro-82M table-read studio with spatial Virtual Roundtable and PDF/WAV/Fountain/FDX export.",
     "homepage": "https://hannes-software.com/story-loom/",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/hannes-wan/story-loom-official/releases/download/v0.1.2/story-loom-0.1.2-windows-x64-setup.exe#/dl.7z",
-            "hash": "a1cf894f9d95bec0d40c903d1c52f3874b541c0f7eb86d62eedbae87261b0cb3"
+            "url": "https://github.com/hannes-wan/story-loom-official/releases/download/v0.1.4/story-loom-0.1.4-windows-x64-setup.exe#/dl.7z",
+            "hash": "3a2495148be7e221417aad309ba2104484e416c7c50cd934f4c2ab45ffb102fb"
         }
     },
     "pre_install": "Remove-Item \"$dir\\`$PLUGINSDIR\", \"$dir\\Uninstall.exe\" -Force -Recurse -ErrorAction SilentlyContinue",
