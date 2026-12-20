@@ -1,5 +1,5 @@
 {
-    "version": "0.1.11",
+    "version": "0.1.17",
     "description": "Offline audio-to-MIDI drum transcription and five-line percussion notation workbench.",
     "homepage": "https://hannes-software.com/backbeat-forge/",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/hannes-wan/backbeat-forge-official/releases/download/v0.1.11/backbeat-forge-0.1.11-windows-x64-setup.exe#/dl.7z",
-            "hash": "f8f4c85714fb10bda2501327590380a3b7926750971fc9b5f83a1be3f9da8b88"
+            "url": "https://github.com/hannes-wan/backbeat-forge-official/releases/download/v0.1.17/backbeat-forge-0.1.17-windows-x64-setup.exe#/dl.7z",
+            "hash": "f027c24436cd7ba1e89e9547c0c244e74478f16fdcc15330b21036bed78fba0d"
         }
     },
     "pre_install": "Remove-Item \"$dir\\`$PLUGINSDIR\", \"$dir\\Uninstall.exe\" -Force -Recurse -ErrorAction SilentlyContinue",
